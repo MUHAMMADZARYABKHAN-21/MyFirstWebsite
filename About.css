@@ -1,0 +1,223 @@
+/* ===== GLOBAL ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #f5f5f5;
+    color: #111;
+}
+
+/* ===== NAVBAR ===== */
+nav {
+    width: 100%;
+    background-color: rgba(88, 25, 25, 0.9);
+    padding: 12px 0;
+    border-bottom: 3px solid rgb(88, 25, 25);
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    margin: 0;
+    padding: 0;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+    font-weight: 500;
+    padding: 10px 20px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background-color: white;
+    color: rgb(88, 25, 25);
+}
+
+/* ===== ABOUT ME ===== */
+.aboutme {
+    width: 75%;
+    max-width: 1200px;
+    margin: 60px auto;
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.aboutme img {
+    width: 250px;
+    border-radius: 16px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+}
+
+.about-text {
+    max-width: 700px;
+}
+
+.about-text h2 {
+    font-size: 36px;
+    margin-bottom: 20px;
+    color: rgb(88, 25, 25);
+}
+
+.about-text p {
+    font-size: 18px;
+    line-height: 1.6;
+    color: #333;
+}
+
+/* ===== EDUCATION ===== */
+.education {
+    width: 75%;
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: 16px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.08);
+}
+
+.education h2 {
+    margin-bottom: 15px;
+    color: rgb(88, 25, 25);
+}
+
+.education ul {
+    padding-left: 20px;
+    list-style-type: disc;
+}
+
+.education li {
+    margin-bottom: 10px;
+    font-size: 16px;
+}
+
+/* ===== SKILLS & HOBBIES ===== */
+.skills-flexbox {
+    width: 75%;
+    max-width: 1200px;
+    margin: 50px auto;
+    display: flex;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.skills, .hobbies {
+    flex: 1;
+    min-width: 250px;
+    padding: 20px;
+    background-color: white;
+    border-radius: 16px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.08);
+}
+
+.skills h2, .hobbies h2 {
+    margin-bottom: 15px;
+    color: rgb(88, 25, 25);
+}
+
+.skills ul, .hobbies ul {
+    list-style-type: disc;
+    padding-left: 20px;
+}
+
+.skills li, .hobbies li {
+    margin-bottom: 8px;
+    font-size: 16px;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    background-color: rgba(88, 25, 25, 0.9);
+    text-align: center;
+    padding: 25px 0;
+    margin-top: 50px;
+    color: white;
+}
+
+.linkedin-link {
+    display: inline-block;
+    margin-top: 10px;
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    border: 1px solid white;
+    padding: 8px 15px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.linkedin-link:hover {
+    background-color: white;
+    color: rgb(88, 25, 25);
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+    .aboutme {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .skills-flexbox {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .about-text {
+        max-width: 100%;
+    }
+
+    .education {
+        width: 90%;
+    }
+
+    .skills, .hobbies {
+        width: 90%;
+        margin: 0 auto;
+    }
+
+    .aboutme img {
+        width: 80%;
+    }
+}
+.aboutme {
+    width: 80%;
+    max-width: 1000px;
+    margin: 60px auto;
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+/* ===== LIST HOVER EFFECTS (Skills, Hobbies, Education) ===== */
+.skills ul li,
+.hobbies ul li,
+.Education ul li {
+    padding: 10px 15px;
+    margin-bottom: 8px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* Hover effect */
+.skills ul li:hover,
+.hobbies ul li:hover,
+.Education ul li:hover {
+    background-color: rgba(162, 177, 73, 0.2); /* soft highlight */
+    color: rgb(88, 25, 25);
+    transform: translateX(8px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+}
